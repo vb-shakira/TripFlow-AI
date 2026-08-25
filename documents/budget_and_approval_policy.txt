@@ -1,0 +1,4 @@
+Trip Budget and Approval Policy
+
+A final trip plan must include transport, accommodation, activity, food, local-transport and contingency estimates. TripFlow uses a ten percent contingency in the demonstration validator. A plan exceeding the traveller's stated budget must be marked Revision Required and must not be finalized without explicit human approval.
+

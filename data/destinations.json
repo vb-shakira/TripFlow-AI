@@ -1,0 +1,14 @@
+[
+  {"name":"Munnar","state":"Kerala","tags":["nature","mountains","waterfalls","peaceful"],"climate":"cool","daily_cost":3200,"best_for":"Nature, tea gardens and relaxed travel","source":"TripFlow destination catalogue"},
+  {"name":"Goa","state":"Goa","tags":["beach","food","nightlife","heritage"],"climate":"warm","daily_cost":4200,"best_for":"Beaches, food and coastal culture","source":"TripFlow destination catalogue"},
+  {"name":"Jaipur","state":"Rajasthan","tags":["heritage","food","shopping","culture"],"climate":"warm","daily_cost":3500,"best_for":"Forts, markets and cultural travel","source":"TripFlow destination catalogue"},
+  {"name":"Manali","state":"Himachal Pradesh","tags":["nature","mountains","adventure","snow"],"climate":"cold","daily_cost":4000,"best_for":"Mountain scenery and adventure","source":"TripFlow destination catalogue"},
+  {"name":"Pondicherry","state":"Puducherry","tags":["beach","heritage","food","peaceful"],"climate":"warm","daily_cost":3000,"best_for":"Coastal heritage and relaxed cafés","source":"TripFlow destination catalogue"},
+  {"name":"Coorg","state":"Karnataka","tags":["nature","waterfalls","peaceful","coffee"],"climate":"cool","daily_cost":2800,"best_for":"Nature, coffee estates and short breaks","source":"TripFlow destination catalogue"},
+  {"name":"Ooty","state":"Tamil Nadu","tags":["nature","mountains","peaceful","family"],"climate":"cool","daily_cost":3100,"best_for":"Gardens, viewpoints and family hill holidays","source":"TripFlow destination catalogue"},
+  {"name":"Wayanad","state":"Kerala","tags":["nature","waterfalls","wildlife","peaceful"],"climate":"cool","daily_cost":2900,"best_for":"Forest stays, waterfalls and wildlife","source":"TripFlow destination catalogue"},
+  {"name":"Rishikesh","state":"Uttarakhand","tags":["adventure","nature","culture","wellness"],"climate":"mild","daily_cost":2700,"best_for":"River adventure, yoga and spiritual travel","source":"TripFlow destination catalogue"},
+  {"name":"Udaipur","state":"Rajasthan","tags":["heritage","culture","romantic","food"],"climate":"warm","daily_cost":3900,"best_for":"Lakes, palaces and romantic heritage trips","source":"TripFlow destination catalogue"},
+  {"name":"Hampi","state":"Karnataka","tags":["heritage","culture","adventure","peaceful"],"climate":"warm","daily_cost":2400,"best_for":"Ruins, cycling and budget heritage trips","source":"TripFlow destination catalogue"},
+  {"name":"Darjeeling","state":"West Bengal","tags":["nature","mountains","peaceful","culture"],"climate":"cool","daily_cost":3300,"best_for":"Tea estates, Himalayan views and rail heritage","source":"TripFlow destination catalogue"}
+]

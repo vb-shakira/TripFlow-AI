@@ -1,0 +1,4 @@
+TripFlow Stay and Cancellation Guidance
+
+Every stay recommendation must show the cancellation condition supplied by the accommodation catalogue. Non-refundable options must be clearly identified. The traveller must approve the property before any booking step. Accessibility requests must be confirmed directly with the property.
+

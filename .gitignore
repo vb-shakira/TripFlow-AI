@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-*/
+node_modules/
+dist/
+.build/
+presentation/SupplyFlow_AI_Capstone/
+*.inspect.ndjson
+.coverage
+htmlcov/
+logs/*.log
+logs/*.jsonl
+rag/vector_store/
+memory/*.sqlite*
+evaluation/results.json
+tmp/
